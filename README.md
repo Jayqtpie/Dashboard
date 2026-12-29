@@ -16,7 +16,7 @@ Local-first web dashboard for daily execution + growth tracking + funnel monitor
 
 ### 1) Install
 ```bash
-cd /home/ubuntu/.openclaw/workspace/projects/guidedbarakah-command-center
+cd guidedbarakah-command-center
 npm install
 ```
 
